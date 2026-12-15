@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Favorite Place - Boracay</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      color: #333;
+      background-color: #f4f9fb;
+    }
+
+    /* HEADER */
+    header {
+      background-color: #0077b6;
+      color: white;
+      text-align: center;
+      padding: 25px 10px;
+    }
+
+    header h1 {
+      font-size: 32px;
+    }
+
+    .logo {
+      font-size: 40px;
+    }
+
+    /* NAVIGATION */
+    nav {
+      background-color: #023e8a;
+      text-align: center;
+      position: sticky;
+      top: 0;
+    }
+
+    nav a {
+      display: inline-block;
+      color: white;
+      text-decoration: none;
+      padding: 14px 22px;
+    }
+
+    nav a:hover {
+      background-color: #00b4d8;
+    }
+
+    /* SECTIONS */
+    section {
+      max-width: 900px;
+      margin: 30px auto;
+      padding: 25px;
+      background-color: white;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+    }
+
+    section h2 {
+      color: #0077b6;
+      margin-bottom: 15px;
+      border-bottom: 2px solid #00b4d8;
+      padding-bottom: 5px;
+    }
+
+    section p {
+      margin-bottom: 12px;
+    }
+
+    .featured {
+      width: 100%;
+      height: 300px;
+      object-fit: cover;
+      border-radius: 8px;
+      margin: 15px 0;
+    }
+
+    /* GALLERY */
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 15px;
+    }
+
+    figure {
+      text-align: center;
+      overflow: hidden;
+      border-radius: 8px;
+      background-color: #eaf6fb;
+    }
+
+    figure img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.3s;
+    }
+
+    figure:hover img {
+      transform: scale(1.1);
+    }
+
+    figcaption {
+      padding: 8px;
+      font-size: 14px;
+    }
+
+    /* CONTACT FORM */
+    label {
+      display: block;
+      margin-top: 10px;
+      font-weight: bold;
+    }
+
+    input,
+    textarea {
+      width: 100%;
+      padding: 8px;
+      margin-top: 5px;
+      border: 1px solid #aaa;
+      border-radius: 4px;
+      font-family: Arial, sans-serif;
+    }
+
+    button {
+      margin-top: 15px;
+      margin-right: 8px;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 4px;
+      background-color: #0077b6;
+      color: white;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #023e8a;
+    }
+
+    /* FOOTER */
+    footer {
+      background-color: #023e8a;
+      color: white;
+      text-align: center;
+      padding: 20px 10px;
+      margin-top: 30px;
+    }
+
+    @media (max-width: 700px) {
+      .gallery {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 450px) {
+      .gallery {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="logo">🏝️ Boracay</div>
+    <h1>My Favorite Place</h1>
+    <p>White sand, blue water, and happy memories</p>
+  </header>
+
+  <!-- NAVIGATION -->
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <main>
+
+    <!-- HOME -->
+    <section id="home">
+      <h2>Home</h2>
+      <p><b>Welcome to my website!</b> This page is all about Boracay, my favorite place in the Philippines.</p>
+      <p>Boracay is a small island famous for its beautiful beaches, clear water, and relaxing atmosphere.</p>
+      <img class="featured" src="/IMG_e99a5bd0-0b41-437c-b7a3-9b01c8085c46.jpg" alt="Featured image of Boracay beach">
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+      <h2>About</h2>
+      <p><b>Location:</b> Boracay is a small island in Malay, Aklan, in the Visayas region of the Philippines. It is about 315 kilometers south of Manila and can be reached by plane and a short boat ride.</p>
+      <p><b>History:</b> Boracay was first home to the Ati people, the first settlers of the island. Later, it became popular with tourists because of its beaches, especially White Beach. Today, it is one of the most visited tourist spots in the country.</p>
+      <p><b>Why I like it:</b> I like Boracay because it is peaceful and beautiful. I enjoy the soft white sand, the sunset, and the fun activities like swimming and island hopping. It is a place where I can relax and forget my problems.</p>
+    </section>
+
+    <!-- GALLERY -->
+    <section id="gallery">
+      <h2>Gallery</h2>
+      <div class="gallery">
+        <figure>
+          <img src="/IMG_933f06f1-249a-48f5-8662-87c48f1b6f9a.jpg" alt="White Beach">
+          <figcaption>White Beach</figcaption>
+        </figure>
+        <figure>
+          <img src="/IMG_a27caf29-e819-428f-bea6-61a982bc9004.jpg" alt="Sunset">
+          <figcaption>Beautiful Sunset</figcaption>
+        </figure>
+        <figure>
+          <img src="/IMG_409b4cac-16b0-4348-866f-69bcc9233b90.jpg" alt="Island hopping">
+          <figcaption>Island Hopping</figcaption>
+        </figure>
+        <figure>
+          <img src="/IMG_693496b3-2196-4c82-b9cd-5af83d3cb0cb.jpg" alt="Clear water">
+          <figcaption>Clear Blue Water</figcaption>
+        </figure>
+        <figure>
+          <img src="/IMG_31cfa16f-fccd-49d7-b69f-2a50d7763acf.jpg" alt="Boats">
+          <figcaption>Paraw Sailing</figcaption>
+        </figure>
+        <figure>
+  <img src="/IMG_b3d503e6-ec58-490e-acaa-1aa3e8bfbb12.jpg" alt="Beachside food">
+  <figcaption>Beachside Food</figcaption>
+</figure>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <h2>Contact</h2>
+      <form action="#" method="post">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+      </form>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>Student Name: Your Name Here</p>
+    <p>Course and Section: BSIT 1-A</p>
+    <p>&copy; <span id="year">2026</span> All Rights Reserved</p>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>
